@@ -30,19 +30,19 @@
 
   /* APP BACKGROUND */
   --background-shading-percent: 0%;
-  --background-image: url(https://raw.githubusercontent.com/thepistoneer/PistonDCTheme/refs/heads/main/XBGPortrait.png);
+  --background-image: url(https://raw.githubusercontent.com/thepistoneer/PistonDCTheme/refs/heads/main/Images/TransparentSquare.png);
   --background-attachment: fixed;
   --background-filter: saturate(calc(var(--saturation-factor, 1) * 1));
 
   /* USER POPOUT BACKGROUND */
-  --user-popout-image: url(https://github.com/thepistoneer/PistonDCTheme/blob/main/shapesSquare.png?raw=true);
+  --user-popout-image: url(https://raw.githubusercontent.com/thepistoneer/PistonDCTheme/refs/heads/main/Images/BlackSquare.png);
   --user-popout-attachment: var(--background-attachment);
-  --user-popout-filter: var(--background-filter);
+  --user-popout-filter: opacity(75%);
 
   /* USER MODAL BACKGROUND */
   --user-modal-image: var(--user-popout-image);
   --user-modal-attachment: var(--background-attachment);
-  --user-modal-filter: var(--background-filter);
+  --user-modal-filter: var(--user-popout-filter);
 
   /* HOME ICON */
   --home-icon: url(https://clearvision.github.io/icons/discord.svg);
